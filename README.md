@@ -23,10 +23,61 @@ flowchart TB
     B --> D[Spot-Check Key Outputs]
     C --> D
     D --> E[Project Report & Insights]
-    
-## 🗂️ Dataset Overview (dataset/)FileDescriptionaccount.csvStatic characteristics of each bank accountclient.csvDemographic information about clientsdisp.csvLinks clients to accounts (owner/disponent)district.csvDemographic and economic statistics by regionloan.csvLoans granted to accounts and their statusorder.csvPermanent payment orders and debitscard.csvCredit cards issued to accountstrans.csvHistorical account transactions
-## 📊 Dashboard PreviewReplace the filenames below with your actual screenshot names in images/.Overview PageLoan & Transaction Analysis
-## 🧰 Tools & TechnologiesSQL – Standalone querying, joins, aggregations, and metric calculationPower BI Desktop – Power Query, data modeling, DAX measures, and interactive dashboardsGit & GitHub – Version control and project documentation
-## 💡 Key InsightsCustomer & Account Distribution: (Add your top finding here)Loan Portfolio Performance: (Add your exact breakdown of loan statuses)Transaction Trends: (Add your main takeaway on transaction volume and value)Cross-Tool Check: Selected headline metrics from the Power BI dashboard were checked against the SQL query outputs to confirm the findings.
-## ▶️ How to Explore This ProjectSQL Scripts: Browse the 6 .sql files in sql_queries/ to review the queries and analysis logic.Power BI Dashboard: Download and extract the .zip file inside powerbi_and_report/, then open the .pbix file in Power BI Desktop to interact with the visuals and slicers.Project Report: Open the report file inside powerbi_and_report/ for the full summary and takeaways.
-## ✍️ AuthorOmkar Rajesh ShirsatM.Sc. Big Data Analytics | St. Xavier's College, Mumbai
+```
+
+---
+
+## 🗂️ Dataset Overview (`dataset/`)
+
+| File | Description |
+| :--- | :--- |
+| `account.csv` | Static characteristics of each bank account |
+| `client.csv` | Demographic information about clients |
+| `disp.csv` | Links clients to accounts (owner/disponent) |
+| `district.csv` | Demographic and economic statistics by region |
+| `loan.csv` | Loans granted to accounts and their status |
+| `order.csv` | Permanent payment orders and debits |
+| `card.csv` | Credit cards issued to accounts |
+| `trans.csv` | Historical account transactions |
+
+---
+
+## 📊 Dashboard Preview
+
+> *Replace the filenames below with your actual screenshot names in `images/`.*
+
+| Overview Page | Loan & Transaction Analysis |
+| :---: | :---: |
+| ![Dashboard Page 1](images/dashboard_page1.png) | ![Dashboard Page 2](images/dashboard_page2.png) |
+
+---
+
+## 🧰 Tools & Technologies
+
+- **SQL** – Standalone querying, joins, aggregations, and metric calculation
+- **Power BI Desktop** – Power Query, data modeling, DAX measures, and interactive dashboards
+- **Git & GitHub** – Version control and project documentation
+
+---
+
+## 💡 Key Insights
+
+- **Customer & Account Distribution:** *(Add your top finding here)*
+- **Loan Portfolio Performance:** *(Add your exact breakdown of loan statuses)*
+- **Transaction Trends:** *(Add your main takeaway on transaction volume and value)*
+- **Cross-Tool Check:** Selected headline metrics from the Power BI dashboard were checked against the SQL query outputs to confirm the findings.
+
+---
+
+## ▶️ How to Explore This Project
+
+1. **SQL Scripts:** Browse the 6 `.sql` files in `sql_queries/` to review the queries and analysis logic.
+2. **Power BI Dashboard:** Download and **extract the `.zip` file** inside `powerbi_and_report/`, then open the `.pbix` file in **Power BI Desktop** to interact with the visuals and slicers.
+3. **Project Report:** Open the report file inside `powerbi_and_report/` for the full summary and takeaways.
+
+---
+
+## ✍️ Author
+
+**Omkar Rajesh Shirsat**  
+M.Sc. Big Data Analytics | St. Xavier's College, Mumbai
