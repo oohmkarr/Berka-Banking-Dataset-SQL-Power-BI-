@@ -1,16 +1,16 @@
 # 🏦 Berka Banking Dataset Analysis | SQL & Power BI
 
-This repository contains **two standalone analyses** of the **Berka Czech Bank dataset**—one built using **SQL** and the other built using **Power BI**—along with the raw dataset files and a project report. Both analyses were created separately on the same dataset, with selected headline outputs spot-checked across both tools to verify consistency.
+This repository presents **two standalone analyses** of the **Berka Czech Bank dataset**—one built using **SQL** and the other built using **Power BI**—along with the raw dataset files and a project report. Both analyses were developed separately on the same dataset, with selected key outputs spot-checked across both tools to confirm consistency.
 
 ---
 
 ## 📌 Project Overview
 
-The Berka dataset covers core banking operations across accounts, clients, districts, dispositions, loans, standing orders, cards, and transactions. This project explores the dataset from two angles:
+The Berka dataset captures core banking operations across accounts, clients, districts, dispositions, loans, standing orders, credit cards, and transactions. This repository organizes the work into two independent analytical tracks:
 
-- **SQL Analysis (`sql_queries/`):** 6 standalone SQL scripts covering table exploration, aggregations, joins, and key banking metrics.
-- **Power BI Dashboard (`powerbi_and_report/`):** An interactive report built with Power Query, relational data modeling, DAX measures, and visual dashboards.
-- **Project Report (`powerbi_and_report/`):** Documentation summarizing the methodology, observations, and key takeaways.
+- **SQL Analysis (`sql_queries/`):** 6 standalone SQL scripts covering exploratory analysis, relational joins, aggregations, and key banking metrics.
+- **Power BI Dashboard (`powerbi_and_report/`):** An interactive report built independently with Power Query, data modeling, DAX measures, and visual dashboards.
+- **Project Report (`powerbi_and_report/`):** Written summary documenting the approach, observations, and key findings.
 
 ---
 
