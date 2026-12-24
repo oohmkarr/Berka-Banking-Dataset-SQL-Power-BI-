@@ -1,0 +1,54 @@
+Page 1
+Executive Banking Overview
+
+Business performance and overall banking activity
+- Total customers, accounts, transactions and cards
+- Monthly deposits and withdrawals
+- Transaction value contribution by type
+- Rank transaction operations by monetary value
+- Compare monthly transaction values with previous months using LAG()
+- Identify unusual changes in transaction activity
+  
+  Page 2
+  Customer & Regional Analysis
+  
+  Customer distribution, demographics and regional comparisons
+- Top districts by customer count
+- Customers with multiple accounts
+- Rank districts by urbanization ratio
+- Compare customer distribution with regional averages
+- Identify districts with high salaries but low customer counts
+- Calculate each region's percentage contribution to total customers
+  
+  Page 3
+  Transaction Intelligence
+  
+  Account behavior, transaction patterns and cash flow
+- Find the top 10 most active accounts
+- Calculate cumulative transaction amounts
+- Find the second-highest transaction for each account
+- Identify accounts with no recent transactions
+- Calculate rolling 3-month transaction averages
+- Detect consecutive periods of increasing transaction activity
+  
+  Page 4
+  Loan Portfolio & Credit Risk Analysis
+  
+  Loan performance and historical repayment problems
+- Calculate historical payment problem rates
+- Find districts with the highest problem-loan concentration
+- Rank loan amounts by district
+- Compare average loan amounts across durations
+- Calculate monthly loan issuance growth
+- Identify loan durations with unusually high payment problems
+  
+  Page 5
+  Banking Products & Card Intelligence
+  
+  Card issuance, ownership and account product usage
+- Find customers with multiple cards
+- Calculate card-category percentages
+- Rank districts by card issuance
+- Find customers with accounts but no cards
+- Analyze card issuance trends using window functions
+- Compare card ownership across account ownership types
